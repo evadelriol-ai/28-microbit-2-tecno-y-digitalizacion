@@ -1,0 +1,42 @@
+{
+    "name": "28 Proyecto - microbit - 2 (Tecno y Digitalización) Martín Serén del Río 2o ESO A.hex",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "Mini Car": "github:keyestudio2019/MiniCar#6a11b75a8fd87ccce69f3d02ed5c1666aaa25e1e",
+        "ir": "github:tinkertanker/pxt-ir-receiver#v0.2.1",
+        "ContinuousServo": "github:tinkertanker/pxt-continuous-servo#v0.0.6",
+        "OLED12864_I2C": "github:makecode-extensions/oled12864_i2c#v1.5.0",
+        "SSD1306_OLED": "github:tinkertanker/pxt-oled-ssd1306#v2.0.18",
+        "pxt-kitronik-I2C-16-servo": "github:kitronikltd/pxt-kitronik-i2c-16-servo#v0.9.5",
+        "ServoBit": "github:4tronix/servobit#v1.3.1",
+        "servo": "*",
+        "MakerBit-IR-Transmitter": "github:1010technologies/pxt-makerbit-ir-transmitter#v1.0.0",
+        "powerfunctions": "github:philipphenkel/pxt-powerfunctions#v1.5.1",
+        "ArtecRobo": "github:artec-kk/pxt-artecrobo-kit#v0.1.3",
+        "kittenwifi": "github:kittenbot/pxt-kittenwifi#v0.2.7"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "main.py"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v5.0.12",
+        "tag": "v5.0.12",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/97491d6832cccab6b5bdc05b58e4c6b5dcc18cdd",
+        "target": "8.0.18",
+        "pxt": "8.0.7",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
